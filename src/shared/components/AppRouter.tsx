@@ -11,11 +11,14 @@ const HomePage = () => (
     <h1>Bienvenido a la Ñango</h1>
     <p>Selecciona una opción del menú para comenzar</p>
     <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-      <a href="/auth/login" style={{ padding: '0.5rem 1rem', backgroundColor: '#007bff', color: 'white', textDecoration: 'none', borderRadius: '4px' }}>
+      <a href="/auth/login" style={{ padding: '0.5rem 1rem', backgroundColor: '#28a745', color: 'white', textDecoration: 'none', borderRadius: '4px' }}>
         Iniciar Sesión
       </a>
-      <a href="/rides" style={{ padding: '0.5rem 1rem', backgroundColor: '#dc3545', color: 'white', textDecoration: 'none', borderRadius: '4px' }}>
+      <a href="/rides" style={{ padding: '0.5rem 1rem', backgroundColor: '#007bff', color: 'white', textDecoration: 'none', borderRadius: '4px' }}>
         Viajes
+      </a>
+      <a href="/reports" style={{ padding: '0.5rem 1rem', backgroundColor: '#dc3545', color: 'white', textDecoration: 'none', borderRadius: '4px' }}>
+        Reportes
       </a>
       <a href="/profile" style={{ padding: '0.5rem 1rem', backgroundColor: '#28a745', color: 'white', textDecoration: 'none', borderRadius: '4px' }}>
         Mi Perfil
